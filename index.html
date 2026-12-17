@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Happy Birthday Cutiee 💌</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>document.documentElement.className='js'</script>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;color-scheme:light}
+body{margin:0;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);background:linear-gradient(#fff3f7,#ffe3ee 50%,#e8f3ff);color:#7a2e4d;font-family:'Trebuchet MS','Segoe UI',sans-serif;text-align:center;overflow-x:hidden}
+img{max-width:100%;mix-blend-mode:multiply}
+h1,h2{font-family:Georgia,'Times New Roman',serif;margin:.2em 0}
+section{min-height:100vh;padding:48px 20px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;transition:opacity 1s,transform 1s}
+.js section{opacity:0;transform:translateY(40px)}
+.js section.in{opacity:1;transform:none}
+#hr{position:fixed;inset:0;pointer-events:none;z-index:1;overflow:hidden}
+#hr i{position:absolute;bottom:-30px;font-style:normal;animation:up linear forwards}
+@keyframes up{to{transform:translateY(-110vh) rotate(30deg);opacity:0}}
+#gate{position:fixed;inset:0;z-index:50;background:#fff3f7;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;transition:.8s;padding:20px}
+#gate.go{opacity:0;pointer-events:none;transform:scale(1.2)}
+.fly{animation:fly 3s ease-in-out infinite}@keyframes fly{50%{transform:translate(14px,-18px) rotate(4deg)}}
+.bob{animation:bob 2.2s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-10px)}}
+.btn{border:0;background:#ff8fb1;color:#fff;font-size:1.05rem;padding:13px 26px;border-radius:40px;box-shadow:0 6px 0 #d9658c;cursor:pointer;font-family:inherit;text-decoration:none;display:inline-block}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 #d9658c}
+.big{font-size:2.3rem;color:#e0507f}
+.row{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;width:100%}
+.row img{width:42%;max-width:170px}
+.card{background:#fff;border-radius:22px;padding:18px;box-shadow:0 10px 30px #ff8fb133;max-width:340px;width:100%}
+.pol{background:#fff;padding:10px 10px 30px;box-shadow:0 8px 20px #0002;width:78%;max-width:290px;border-radius:6px}
+.pol img{width:100%;mix-blend-mode:normal;border-radius:4px;display:block}
+.pol p{margin:10px 0 0;font-family:cursive}
+.gal{display:flex;flex-direction:column;gap:18px;align-items:center;width:100%}
+.gal .pol:nth-child(1){transform:rotate(-4deg)}.gal .pol:nth-child(2){transform:rotate(3deg)}.gal .pol:nth-child(3){transform:rotate(-2deg)}
+.player{background:#f9cfdb;border-radius:26px;padding:16px;width:100%;max-width:310px;box-shadow:0 12px 30px #c4678a44}
+.art{width:100%;aspect-ratio:1;border-radius:16px;overflow:hidden;background:#fff}
+.art img{width:100%;height:100%;object-fit:cover;mix-blend-mode:normal;transition:transform 8s linear}
+.player.on .art img{transform:scale(1.15)}
+.bar{height:10px;background:#fff;border-radius:10px;margin:14px 0 4px;overflow:hidden;cursor:pointer}
+.bar b{display:block;height:100%;width:0;background:#7a2e4d}
+.ctl{display:flex;justify-content:space-around;align-items:center;font-size:1.6rem}
+.ctl span{cursor:pointer;user-select:none}.ctl .act{background:#fff;border-radius:50%}
+.cake{position:relative;width:220px;height:210px;margin-top:20px;cursor:pointer}
+.l{position:absolute;left:0;right:0;border-radius:14px}
+.l1{bottom:0;height:70px;background:#ff9ec0}.l2{bottom:62px;left:25px;right:25px;height:60px;background:#ffd0e0}.l3{bottom:114px;left:50px;right:50px;height:46px;background:#fff}
+.l1:before,.l2:before{content:"";position:absolute;top:0;left:0;right:0;height:14px;background:#fff;border-radius:14px 14px 40% 40%}
+.can{position:absolute;bottom:158px;width:8px;height:34px;background:linear-gradient(#7fd0ff,#4aa8ee);border-radius:3px}
+.fl{position:absolute;top:-18px;left:-3px;width:14px;height:20px;background:radial-gradient(#fff6a8,#ffb02e);border-radius:50% 50% 50% 50%/60% 60% 40% 40%;animation:fk .3s infinite alternate;transform-origin:bottom}
+@keyframes fk{to{transform:scale(.85,1.1) rotate(4deg)}}
+.out .fl{display:none}
+.cam{width:260px;cursor:pointer}
+#flash{position:fixed;inset:0;background:#fff;opacity:0;pointer-events:none;z-index:70}
+#flash.f{opacity:1}
+#shot{min-height:300px;width:100%}
+.drop{animation:dr 1s cubic-bezier(.2,1.4,.4,1)}@keyframes dr{from{transform:translateY(-120px) rotate(-20deg);opacity:0}}
+.gifts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;width:100%;max-width:340px}
+.gb{position:relative;background:#fff;border-radius:18px;padding:8px;box-shadow:0 6px 0 #f3b6cb;cursor:pointer;animation:bob 2.4s ease-in-out infinite}
+.gb:nth-child(2n){animation-delay:.4s}
+.gb img{width:100%;display:block;border-radius:12px}
+.gb.o{animation:none;box-shadow:none;opacity:.6}
+.ck{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:2.4rem;background:#fff9;border-radius:18px}
+#gm{min-height:70px}
+.fc{width:100%;max-width:340px;height:76px;perspective:600px;cursor:pointer;margin:5px 0}
+.fc>div{position:relative;width:100%;height:100%;transition:transform .7s;transform-style:preserve-3d}
+.fc.f>div{transform:rotateY(180deg)}
+.fc span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;border-radius:16px;padding:8px;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:#fff;box-shadow:0 5px 14px #ff8fb133}
+.fc span+span{transform:rotateY(180deg);background:#ffd6e3}
+#arena{position:relative;width:100%;max-width:340px;height:300px;background:#fff9;border-radius:22px;overflow:hidden;border:3px dashed #ff8fb1}
+#arena i{position:absolute;top:-40px;font-size:36px;font-style:normal;cursor:pointer;animation:dn linear forwards}
+@keyframes dn{to{top:310px}}
+.env{width:260px;height:170px;background:#ffb3cb;border-radius:8px;position:relative;cursor:pointer;margin-top:50px}
+.env:before{content:"";position:absolute;inset:0;border-radius:8px;background:linear-gradient(135deg,transparent 50%,#ff9ec0 50%) left/50% 100% no-repeat,linear-gradient(225deg,transparent 50%,#ff9ec0 50%) right/50% 100% no-repeat;z-index:3}
+.fp{position:absolute;top:0;left:0;right:0;height:90px;background:#ff8fb1;clip-path:polygon(0 0,100% 0,50% 100%);z-index:4;transform-origin:top;transition:.6s}
+.env.open .fp{transform:rotateX(180deg);z-index:0}
+.seal{position:absolute;top:62px;left:50%;margin-left:-18px;z-index:5;font-size:34px;transition:.3s}
+.env.open .seal{opacity:0}
+#letter{max-width:340px;background:#fffdf6;border-radius:14px;padding:20px;box-shadow:0 10px 30px #0002;display:none;line-height:1.7;text-align:left;font-family:Georgia,serif}
+#letter.show{display:block;animation:pop .8s}
+@keyframes pop{from{transform:scale(.6) translateY(60px);opacity:0}}
+.cf{position:fixed;top:-10px;width:9px;height:14px;z-index:60;animation:fall 3s linear forwards}
+@keyframes fall{to{transform:translateY(105vh) rotate(720deg)}}
+</style>
+</head>
+<body>
+<noscript><p>Please turn on JavaScript to see this surprise 💌</p></noscript>
+<div id="flash"></div>
+<div id="hr"></div>
+
+<div id="gate">
+  <img class="fly" data-f="cute (13)" width="150" alt="">
+  <h2>A little surprise for you 💌</h2>
+  <p>Made with love, only for Cuttie</p>
+  <button class="btn" onclick="openGate()">Tap to open 🎁</button>
+</div>
+
+<section id="s1">
+  <img class="bob" data-f="cute (3)" width="230" alt="">
+  <p>25 Mangshir</p>
+  <h1 class="big">Happy Birthday<br>Cuttie 💌</h1>
+  <img data-f="cute (12)" width="150" alt="">
+  <p>Scroll down, there’s a lot waiting for you ⬇️</p>
+</section>
+
+<section>
+  <h2>First, a Doraemon hello 🔔</h2>
+  <div class="row"><img class="bob" data-f="cute (8)" alt=""><img class="bob" style="animation-delay:.5s" data-f="cute (15)" alt=""></div>
+  <p class="card">Doraemon came out of his pocket to say: today is the day the world got its cutest princess. 🌸</p>
+</section>
+
+<section>
+  <h2>Teddy bear hugs 🧸</h2>
+  <div class="row"><img data-f="cute (10)" alt=""><img data-f="cute (5)" alt=""></div>
+  <div class="row"><img data-f="cute (2)" alt=""><img data-f="cute (3)" alt=""></div>
+  <p class="card">Sending you the biggest, warmest bear hug in the whole world.</p>
+</section>
+
+<section>
+  <h2>Flowers for you 💐</h2>
+  <div class="row"><img data-f="cute (6)" alt=""><img data-f="cute (7)" alt=""></div>
+  <p class="card">If I could, I’d give you the whole garden. Please don’t be angry, take the roses! 🌹</p>
+</section>
+
+<section>
+  <h2>My Princess ✨</h2>
+  <div class="gal">
+    <div class="pol"><img data-f="img (3)" alt=""><p>so pretty 🌸</p></div>
+    <div class="pol"><img data-f="img (1)" alt=""><p>that smile 💕</p></div>
+    <div class="pol"><img data-f="img (2)" alt=""><p>pure magic ✨</p></div>
+  </div>
+  <img data-f="cute (11)" width="140" alt="">
+  <p>Doraemon is speechless too! 😳</p>
+</section>
+
+<section>
+  <h2>Your birthday song 🎶</h2>
+  <audio id="au" preload="auto">
+    <source src="song.mp3"><source src="song.m4a"><source src="song.wav"><source src="song.ogg">
+  </audio>
+  <input type="file" id="pick" accept="audio/*" hidden>
+  <div class="player" id="pl">
+    <div class="art"><img data-f="img (1)" alt=""></div>
+    <h3 style="margin:12px 0 0">Aaj Se Teri Galiyan</h3>
+    <small>Meri Ho Gayi · for Princess 💌</small>
+    <div class="bar" id="bar"><b id="pb"></b></div>
+    <div style="display:flex;justify-content:space-between;font-size:.8rem"><span id="t1">0:00</span><span id="t2">0:00</span></div>
+    <div class="ctl">
+      <span id="lp" title="Repeat">🔁</span>
+      <span id="rs" title="Restart">⏮️</span>
+      <span id="pp" style="font-size:2.4rem">▶️</span>
+      <span id="fw" title="+10s">⏭️</span>
+      <span id="ch" title="Choose song file">🎵</span>
+    </div>
+  </div>
+  <button class="btn" style="font-size:.95rem" onclick="document.getElementById('pick').click()">Choose song file 🎵</button>
+  <a class="btn" style="font-size:.95rem" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=Aaj+Se+Teri+Galiyan+Meri+Ho+Gayi">Play on YouTube 🎧</a>
+  <img data-f="cute (4)" width="130" alt="">
+</section>
+
+<section>
+  <h2>Make a wish 🎂</h2>
+  <p>Tap the cake to blow out the candles</p>
+  <div class="cake" id="ck">
+    <div class="l l3"></div><div class="l l2"></div><div class="l l1"></div>
+    <div class="can" style="left:80px"><i class="fl"></i></div>
+    <div class="can" style="left:106px"><i class="fl"></i></div>
+    <div class="can" style="left:132px"><i class="fl"></i></div>
+  </div>
+  <p id="wish" class="card" style="visibility:hidden">Your wish is on its way to the stars 🌠<br>May it come true, Princess!</p>
+  <img data-f="cute (14)" width="130" alt="">
+</section>
+
+<section>
+  <h2>Say cheese 📸</h2>
+  <p>Tap the camera to take a memory</p>
+  <img class="cam bob" id="cam" data-f="cute (9)" alt="">
+  <div id="shot"></div>
+</section>
+
+<section>
+  <h2>Doraemon’s 4D pocket 🎁</h2>
+  <p>Tap each Doraemon gift to open it</p>
+  <div class="gifts" id="gf"></div>
+  <p id="gm" class="card">Tap a gift!</p>
+</section>
+
+<section>
+  <h2>Wishes for you 💫</h2>
+  <p>Tap a card to flip it</p>
+  <div id="wl"></div>
+</section>
+
+<section>
+  <h2>Catch the hearts 🧸</h2>
+  <p>Tap 10 hearts to unlock a surprise · <b id="sc">0</b>/10</p>
+  <div id="arena"></div>
+  <button class="btn" id="gs">Start 💖</button>
+</section>
+
+<section>
+  <h2>A letter for you 💌</h2>
+  <div class="env" id="en"><div class="fp"></div><div class="seal">💖</div></div>
+  <p id="hint">Tap the envelope</p>
+  <div id="letter">
+    <p><b>Happy birthday cuttie 💌</b></p>
+    <p>A little contribution of mine for making your birthday special 🎉</p>
+    <p>Be safe, be successful & be positive. Hope you like it. And I hope to the God we meet earlier.</p>
+    <p>Once again, happy birthday cutiee 🫶🏻💌</p>
+    <p style="text-align:right">— Aman </p>
+  </div>
+  <img class="bob" data-f="cute (12)" width="120" alt="">
+  <h2 class="big" style="font-size:1.6rem">Happy Birthday, Princess! 🎉</h2>
+</section>
+
+<script>
+const $=id=>document.getElementById(id);
+
+/* images: load by file name, hide any that are missing */
+document.querySelectorAll('img[data-f]').forEach(i=>{i.addEventListener('error',()=>{i.style.visibility='hidden'});i.src=i.dataset.f+'.jpeg'});
+
+/* floating hearts (paused when the tab is hidden) */
+const HE=['💖','💗','🧸','🌸','💌','⭐'];
+setInterval(()=>{
+  if(document.hidden)return;
+  const e=document.createElement('i');
+  e.textContent=HE[Math.random()*HE.length|0];
+  e.style.left=Math.random()*100+'%';
+  e.style.fontSize=12+Math.random()*18+'px';
+  e.style.animationDuration=6+Math.random()*6+'s';
+  $('hr').appendChild(e);
+  setTimeout(()=>e.remove(),12500);
+},700);
+
+function confetti(){
+  const cols=['#ff8fb1','#7fd0ff','#ffd95a','#b6f0b0','#c9a7ff'];
+  for(let i=0;i<70;i++){
+    const c=document.createElement('i');
+    c.className='cf';c.style.left=Math.random()*100+'%';
+    c.style.background=cols[i%5];c.style.animationDelay=Math.random()+'s';
+    document.body.appendChild(c);setTimeout(()=>c.remove(),4600);
+  }
+}
+
+/* reveal on scroll (falls back to showing everything) */
+const secs=document.querySelectorAll('section');
+if('IntersectionObserver' in window){
+  const io=new IntersectionObserver(a=>a.forEach(x=>{if(x.isIntersecting)x.target.classList.add('in')}),{threshold:.1});
+  secs.forEach(s=>io.observe(s));
+}else secs.forEach(s=>s.classList.add('in'));
+
+/* music */
+const au=$('au'),pp=$('pp'),pl=$('pl');
+const fm=s=>isFinite(s)?Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0'):'0:00';
+function noSong(){return au.networkState===3||!!au.error}
+function playSong(){
+  if(noSong()){$('pick').click();return}
+  const p=au.play();
+  if(p&&p.catch)p.catch(e=>{if(e.name==='NotSupportedError')$('pick').click()});
+}
+function togSong(){au.paused?playSong():au.pause()}
+au.onplay=()=>{pp.textContent='⏸️';pl.classList.add('on')};
+au.onpause=()=>{pp.textContent='▶️';pl.classList.remove('on')};
+au.ontimeupdate=()=>{if(au.duration){$('pb').style.width=au.currentTime/au.duration*100+'%';$('t1').textContent=fm(au.currentTime)}};
+au.onloadedmetadata=()=>{$('t2').textContent=fm(au.duration)};
+pp.onclick=togSong;
+$('rs').onclick=()=>{au.currentTime=0};
+$('fw').onclick=()=>{if(au.duration)au.currentTime=Math.min(au.duration-.1,au.currentTime+10)};
+$('lp').onclick=()=>{au.loop=!au.loop;$('lp').classList.toggle('act',au.loop)};
+$('ch').onclick=()=>$('pick').click();
+$('bar').onclick=e=>{if(au.duration){const r=$('bar').getBoundingClientRect();au.currentTime=(e.clientX-r.left)/r.width*au.duration}};
+$('pick').onchange=e=>{const f=e.target.files[0];if(f){au.src=URL.createObjectURL(f);au.load();playSong()}};
+
+/* opening gate: starts the music (a tap is allowed to autoplay) */
+function openGate(){
+  $('gate').classList.add('go');
+  $('s1').classList.add('in');
+  confetti();
+  if(!noSong()){const p=au.play();if(p&&p.catch)p.catch(()=>{})}
+}
+
+/* cake */
+$('ck').onclick=()=>{
+  if($('ck').classList.contains('out'))return;
+  $('ck').classList.add('out');$('wish').style.visibility='visible';confetti();
+};
+
+/* camera */
+const PH=['img (3)','img (1)','img (2)'],CP=['Princess in pink 🌸','Smile of the day 💕','Forever cute 🧸'];
+let ci=0;
+$('cam').onclick=()=>{
+  const f=$('flash');f.classList.add('f');setTimeout(()=>f.classList.remove('f'),90);
+  $('shot').innerHTML='<div class="pol drop" style="margin:14px auto;transform:rotate(-3deg)"><img src="'+PH[ci%3]+'.jpeg" alt=""><p>'+CP[ci%3]+'</p></div>';
+  ci++;
+};
+
+/* Doraemon gifts */
+const GI=[8,11,12,13,14,15];
+const GM=['🧸 Doraemon’s Anywhere Door: it opens straight to my hug, anytime!','🍰 A pocket full of dorayaki and your favourite sweets, forever!','🌸 A bouquet of flowers that never fades, just for you.','⭐ A wish-star: make a wish tonight and look up at the sky!','🚁 Take-copter ride: let’s fly away to wherever you want someday!','💌 The best gift: you are loved more than you know, Princess!'];
+let opened=0;
+GI.forEach((n,i)=>{
+  const d=document.createElement('div');d.className='gb';
+  const src='cute ('+n+').jpeg';
+  d.innerHTML='<img src="'+src+'" alt="">';
+  d.onclick=()=>{
+    if(!d.classList.contains('o')){d.classList.add('o');d.insertAdjacentHTML('beforeend','<b class="ck">✨</b>');opened++}
+    $('gm').textContent=GM[i]+(opened===6?' 🎉 All gifts opened!':'');
+    if(opened===6)confetti();
+  };
+  $('gf').appendChild(d);
+});
+
+/* wishes */
+const W=[['May every dream of yours come true 🌠','You deserve the whole sky'],['Always keep smiling 😊','Your smile makes days brighter'],['Health and happiness 🌼','Stay safe and strong'],['Success in everything 🏆','Your hard work will shine'],['Lots of laughter 😂','Silly moments forever'],['Peace in your heart 🕊️','No worries, just joy'],['A year full of surprises 🎁','Only good ones!'],['Never forget 💖','You are special, Princess']];
+W.forEach(w=>{
+  const c=document.createElement('div');c.className='fc';
+  c.innerHTML='<div><span><b>'+w[0]+'</b></span><span>'+w[1]+'</span></div>';
+  c.onclick=()=>c.classList.toggle('f');
+  $('wl').appendChild(c);
+});
+
+/* heart-catching game (can be replayed) */
+let caught=0,gt=null;
+function startGame(){
+  clearInterval(gt);caught=0;$('sc').textContent=0;
+  const a=$('arena');a.innerHTML='';$('gs').style.display='none';
+  gt=setInterval(()=>{
+    const e=document.createElement('i');
+    e.textContent=['💖','🧸','💗','🌸'][Math.random()*4|0];
+    e.style.left=Math.random()*85+'%';
+    e.style.animationDuration=2.5+Math.random()*1.5+'s';
+    e.onclick=()=>{
+      e.remove();caught++;$('sc').textContent=Math.min(caught,10);
+      if(caught>=10){
+        clearInterval(gt);
+        a.innerHTML='<div style="padding:60px 20px"><div style="font-size:3rem">🎉🧸</div><h3>You caught them all!</h3><p>Secret: you caught my heart long ago 💌</p></div>';
+        $('gs').textContent='Play again 💖';$('gs').style.display='inline-block';
+        confetti();
+      }
+    };
+    a.appendChild(e);setTimeout(()=>e.remove(),4200);
+  },650);
+}
+$('gs').onclick=startGame;
+
+/* letter */
+$('en').onclick=()=>{
+  if($('en').classList.contains('open'))return;
+  $('en').classList.add('open');$('hint').style.display='none';
+  setTimeout(()=>$('letter').classList.add('show'),600);confetti();
+};
+</script>
+</body>
+</html>
